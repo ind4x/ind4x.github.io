@@ -487,7 +487,7 @@
                 <span class="hud-label text-muted">Field Roles</span>
               </div>
               <div class="border-l-2 border-line-strong pl-3">
-                <span class="text-3xl font-bold text-ink tabular block font-sans">22+</span>
+                <span class="text-3xl font-bold text-ink tabular block font-sans">23+</span>
                 <span class="hud-label text-muted">Public Repos</span>
               </div>
               <div class="border-l-2 border-line-strong pl-3">
@@ -1030,8 +1030,13 @@
                 <span class="px-2.5 py-1 border border-line bg-bg-raised text-xs">Runtime</span>
               </div>
               <div class="flex flex-wrap items-center gap-2">
-                <a href="https://github.com/ind4x/ai-agent-skills" target="_blank" rel="noopener noreferrer"
+                <a href="https://github.com/ind4x/agent-forge" target="_blank" rel="noopener noreferrer"
                    class="h-10 px-4 border border-line bg-bg-raised flex items-center gap-1.5 font-bold text-ink hover:bg-invert-bg hover:text-invert-fg transition-colors">
+                  <span>AGENT-FORGE</span>
+                  <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+                </a>
+                <a href="https://github.com/ind4x/ai-agent-skills" target="_blank" rel="noopener noreferrer"
+                   class="h-10 px-4 border border-line bg-bg flex items-center gap-1.5 font-semibold text-muted hover:text-ink hover:bg-bg-sunken transition-colors">
                   <span>AI-AGENT-SKILLS</span>
                   <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
                 </a>
@@ -1189,7 +1194,7 @@
             Open-Source First (FOSS) &amp; Self-Hosting
           </h4>
           <p class="text-xs sm:text-sm text-muted font-mono leading-relaxed">
-            Prioritizes free, open-source, and self-hosted stacks to ensure technical sovereignty, security auditability, and zero vendor lock-in. Maintainer of 22+ public repositories and engineering research labs.
+            Prioritizes free, open-source, and self-hosted stacks to ensure technical sovereignty, security auditability, and zero vendor lock-in. Maintainer of 23+ public repositories and engineering research labs.
           </p>
         </div>
         <a href="https://github.com/ind4x" target="_blank" rel="noopener noreferrer"
@@ -1531,15 +1536,22 @@
 
     // Curated GitHub Repositories Fetcher (Prioritizes engineering flagship repos + rate-limit fallback)
     const CURATED_REPOS_PRIORITY = [
+      'agent-forge',
       'spring-boot-portfolio',
       'ai-agent-skills',
       'devctl',
       'smart-factory',
-      'security-lab',
-      'bi-etl-portfolio'
+      'security-lab'
     ];
 
     const FALLBACK_REPOS = [
+      {
+        name: 'agent-forge',
+        html_url: 'https://github.com/ind4x/agent-forge',
+        description: 'CLI and compiler engine converting declarative enterprise operational models into containerized deterministic multi-agent architectures.',
+        language: 'Python',
+        updated_at: '2026-01-01T00:00:00Z'
+      },
       {
         name: 'spring-boot-portfolio',
         html_url: 'https://github.com/ind4x/spring-boot-portfolio',
@@ -1573,13 +1585,6 @@
         html_url: 'https://github.com/ind4x/security-lab',
         description: 'Practical laboratory implementations and DevSecOps engineering: vulnerability auditing, penetration testing, and secure system remediation.',
         language: 'Python',
-        updated_at: '2026-01-01T00:00:00Z'
-      },
-      {
-        name: 'bi-etl-portfolio',
-        html_url: 'https://github.com/ind4x/bi-etl-portfolio',
-        description: 'Business Intelligence and ETL data orchestration pipelines, data warehousing, and analytics.',
-        language: 'SQL / ETL',
         updated_at: '2026-01-01T00:00:00Z'
       }
     ];
